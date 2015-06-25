@@ -10,4 +10,4 @@ aaa-2.0.0-SNAPSHOT
 aaa-2.0.0.redhat-SNAPSHOT
 ```
 
-Package identities have a natural order defined by the ordering rules of their respective [version](Version).
+Package identities have a natural order.
