@@ -1,6 +1,6 @@
 ## Package Identity
 
-A [Package](Package) is identified by a name and a [Version](Version).
+[Packages](Package) are identified by name and [version](Version).
 
 Examples of valid package identities are:
 
