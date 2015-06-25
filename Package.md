@@ -8,5 +8,5 @@ Each package can be associated with post-install commands that are executed afte
 
 A package can have a set of dependencies on other packages.
 
-Technically, a packages is a full distribution of files (i.e. a ZIP file) with external metadata maintained by the Fuse Patch system. It is therefore possible to build a package without prior knowledge of what has already been installed on a server. 
+Technically, a packages is a full distribution of files (i.e. a ZIP file) with external metadata maintained by the system. It is therefore possible to build a package without prior knowledge of what has already been installed on a server. 
 
