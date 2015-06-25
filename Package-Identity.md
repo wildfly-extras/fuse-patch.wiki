@@ -5,9 +5,10 @@
 Examples of valid package identities are:
 
 ```
-aaa-2.0.0
-aaa-2.0.0-SNAPSHOT
-aaa-2.0.0.redhat-SNAPSHOT
+foo-2.0.0
+foo-2.0.0-SNAPSHOT
+foo-2.0.0.redhat-SNAPSHOT
+foo-bar-2.0.0.redhat-SNAPSHOT
 ```
 
 Package identities have a natural order.
