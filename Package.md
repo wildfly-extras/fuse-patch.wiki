@@ -2,7 +2,7 @@
 
 A package is a uniquely [identifiable](Package-Identity) set of [records](Record). The system maintains the set of available packages in the [repository](Repository).
 
-Packages can be installed/updated on the [server instance](Server) independently. A necessary requirement of package independence is that record paths don't overlap.
+Packages can be installed/updated on the [server instance](Server-Instance) independently. A necessary requirement of package independence is that record paths don't overlap.
 
 Each package can be associated with post-install commands that are executed after package install.
 
